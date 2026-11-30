@@ -1,0 +1,7 @@
+konfigurasi,cos,T,w,bobot,generic_max,buang_dialog,nodes,edges,communities,comm_ge3,modularity,null_edges,fdr,jaccard_vs_akhir,ari_vs_akhir
+Baseline user,0.85,300,2,pairs,,False,0,0,0,0,,0.0,,0.0,
+Konfig kerja sebelumnya,0.8,3600,2,pairs,,False,50,39,18,5,0.8494411571334641,5.8,0.14871794871794872,0.23529411764705882,0.7241379310344828
+Kerja + O0 dialog,0.8,3600,2,pairs,,True,44,36,15,5,0.8256172839506178,5.7,0.15833333333333333,0.23809523809523808,0.72
+Kerja + O0 + O1 events,0.8,3600,2,events,,True,8,4,4,0,0.75,0.8,0.2,0.23529411764705882,1.0
+Kerja + O0 + O1 + O2,0.8,3600,2,events,0.0,True,4,2,2,0,0.5,0.6,0.3,0.11764705882352941,1.0
+Teroptimasi (O5),0.77,7200,4,pairs,,True,34,25,11,5,0.8575999999999998,0.8,0.032,1.0,1.0
