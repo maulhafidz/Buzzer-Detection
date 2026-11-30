@@ -1,0 +1,9 @@
+# output hasil run (bisa dibuat ulang; embedding besar)
+outputs/
+
+.ipynb_checkpoints/
+__pycache__/
+
+# jangan pernah di-upload
+tiktok_cookies.json
+uid_map.json

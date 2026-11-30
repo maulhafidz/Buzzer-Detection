@@ -1,0 +1,27 @@
+rank,tier,pipeline,langkah,cos,T,w,nodes,edges,null_edges,est_true_edges,fdr,communities,comm_ge3,modularity,tier_ket
+1,A,definisi awal,"S8 cosine kembali 0.80, w→3",0.8,3600,3,29,20,0.5,19.5,0.025,10,3,0.7900000000000004,"A. Layak (FDR<=5%, >=5 edge, cos>=0.74)"
+2,A,teroptimasi,"S8 cosine kembali 0.80, w→3",0.8,3600,3,27,19,0.5,18.5,0.0263157894736842,9,3,0.770083102493075,"A. Layak (FDR<=5%, >=5 edge, cos>=0.74)"
+3,A,definisi awal,S2 waktu →900,0.85,900,2,12,7,0.3,6.7,0.0428571428571428,5,2,0.7755102040816326,"A. Layak (FDR<=5%, >=5 edge, cos>=0.74)"
+4,A,teroptimasi,S2 waktu →900,0.85,900,2,12,7,0.3,6.7,0.0428571428571428,5,2,0.7755102040816326,"A. Layak (FDR<=5%, >=5 edge, cos>=0.74)"
+5,B,definisi awal,S5 cosine 0.85→0.80,0.8,3600,2,50,39,5.8,33.2,0.1487179487179487,18,5,0.8494411571334641,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+6,B,teroptimasi,S5 cosine 0.85→0.80,0.8,3600,2,44,36,5.7,30.3,0.1583333333333333,15,5,0.8256172839506178,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+7,B,definisi awal,S4 waktu →3600,0.85,3600,2,22,21,3.2,17.8,0.1523809523809524,7,3,0.667800453514739,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+8,B,teroptimasi,S4 waktu →3600,0.85,3600,2,22,21,3.2,17.8,0.1523809523809524,7,3,0.667800453514739,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+9,B,definisi awal,S3 waktu →1800,0.85,1800,2,21,16,1.1,14.9,0.06875,7,3,0.716796875,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+10,B,teroptimasi,S3 waktu →1800,0.85,1800,2,21,16,1.1,14.9,0.06875,7,3,0.716796875,"B. Cukup (FDR<=20%, >=5 edge, cos>=0.74)"
+11,C,definisi awal,S9 w→1,0.8,3600,1,803,633,458.8,174.2,0.7248025276461295,290,67,0.9860415434414268,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+12,C,teroptimasi,S9 w→1,0.8,3600,1,778,612,453.2,158.8,0.7405228758169935,282,65,0.9857159639454862,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+13,C,definisi awal,S6 cosine →0.75,0.75,3600,2,151,123,25.2,97.8,0.2048780487804878,46,17,0.9403463546830596,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+14,C,teroptimasi,S6 cosine →0.75,0.75,3600,2,139,107,24.1,82.9,0.2252336448598131,45,16,0.9430081229801742,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+15,C,definisi awal,S11 waktu →21600,0.8,21600,2,136,125,51.9,73.1,0.4152,36,21,0.9017600000000002,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+16,C,teroptimasi,S11 waktu →21600,0.8,21600,2,126,117,50.4,66.6,0.4307692307692307,34,19,0.8922492512236103,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+17,C,definisi awal,"S10 waktu →7200, w=2",0.8,7200,2,80,67,15.1,51.9,0.2253731343283582,27,13,0.8808197816885729,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+18,C,teroptimasi,"S10 waktu →7200, w=2",0.8,7200,2,74,63,14.5,48.5,0.2301587301587301,25,13,0.870244394053918,"C. Banyak kebetulan (FDR>20%, cos>=0.74)"
+19,D,definisi awal,S1 waktu 300→600,0.85,600,2,4,2,0.2,1.8,0.1,2,0,0.5,"D. Terlalu kecil (<5 edge, cos>=0.74)"
+20,D,teroptimasi,S1 waktu 300→600,0.85,600,2,4,2,0.2,1.8,0.1,2,0,0.5,"D. Terlalu kecil (<5 edge, cos>=0.74)"
+21,E,definisi awal,S7b cosine →0.65,0.65,3600,2,1515,1728,419.9,1308.1,0.2429976851851851,225,119,0.944185065961503,E. Cosine < 0.74 (teks belum tentu mirip)
+22,E,teroptimasi,S7b cosine →0.65,0.65,3600,2,1416,1566,401.3,1164.7,0.2562579821200511,220,120,0.9474478827706864,E. Cosine < 0.74 (teks belum tentu mirip)
+23,E,definisi awal,S7 cosine →0.70,0.7,3600,2,498,477,113.9,363.1,0.2387840670859539,114,48,0.9430841782805732,E. Cosine < 0.74 (teks belum tentu mirip)
+24,E,teroptimasi,S7 cosine →0.70,0.7,3600,2,451,421,108.0,313.0,0.2565320665083135,106,47,0.94427925818518,E. Cosine < 0.74 (teks belum tentu mirip)
+25,F,definisi awal,S0 baseline,0.85,300,2,0,0,0.0,0.0,,0,0,,F. Graph kosong
+26,F,teroptimasi,S0 baseline,0.85,300,2,0,0,0.0,0.0,,0,0,,F. Graph kosong

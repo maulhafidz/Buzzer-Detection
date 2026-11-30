@@ -1,0 +1,10 @@
+rank,optimisasi,edge_sebelum,edge_sesudah,retensi_edge_%,est_true_sebelum,est_true_sesudah,FDR_rata2_sebelum,FDR_rata2_sesudah,delta_est_true,verdict,presisi_sebelum,presisi_sesudah,delta_presisi,retensi_true_%,net_skor,grup
+1,O0 buang pasangan dialog (saling balas),4969,4599,92.6,3046.4,2764.5,0.165,0.171,-281.9,DIPAKAI (alasan validitas),0.613,0.601,-0.012,90.7,-0.0109,1
+2,O2 filter generik far_density<=10,2312,1364,59.0,1717.4,1062.6,0.255,0.234,-654.8,"DITOLAK (gain presisi kecil, <5 poin, dengan kehilangan edge sungguhan)",0.743,0.779,0.036,61.9,0.0223,2
+3,O2 filter generik far_density<=20,2312,1764,76.3,1717.4,1350.9,0.255,0.242,-366.5,"DITOLAK (gain presisi kecil, <5 poin, dengan kehilangan edge sungguhan)",0.743,0.766,0.023,78.7,0.0181,2
+4,O3 mean-centering embedding,13548,12181,89.9,7584.7,7032.7,0.227,0.206,-552.0,"DITOLAK (gain presisi kecil, <5 poin, dengan kehilangan edge sungguhan)",0.56,0.577,0.017,92.7,0.0158,2
+5,O2 filter generik far_density<=5,2312,1078,46.6,1717.4,839.2,0.255,0.233,-878.2,DITOLAK (kehilangan >50% edge sungguhan),0.743,0.778,0.035,48.9,0.0171,3
+6,O2 filter generik far_density<=2,2312,810,35.0,1717.4,637.4,0.255,0.225,-1080.0,DITOLAK (kehilangan >50% edge sungguhan),0.743,0.787,0.044,37.1,0.0163,3
+7,O2 filter generik far_density<=0,2312,357,15.4,1717.4,297.5,0.255,0.169,-1419.9,DITOLAK (kehilangan >50% edge sungguhan),0.743,0.833,0.09,17.3,0.0156,3
+8,O2 filter generik far_density<=50,2312,2184,94.5,1717.4,1617.3,0.255,0.274,-100.1,DITOLAK (presisi turun),0.743,0.741,-0.002,94.2,-0.0019,3
+9,O1 bobot = kejadian berbeda (events),17491,1315,7.5,10113.3,617.5,0.184,0.371,-9495.8,DITOLAK (presisi turun),0.578,0.47,-0.108,6.1,-0.0066,3

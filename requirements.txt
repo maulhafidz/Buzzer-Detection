@@ -1,0 +1,18 @@
+# Python 3.12. Versi = yang terpasang saat proyek dikerjakan.
+# Install: pip install -r requirements.txt
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.10.9
+seaborn==0.13.2
+networkx==3.6.1
+scikit-learn==1.8.0
+tqdm==4.67.3
+igraph==1.0.0
+leidenalg==0.12.0
+# hanya dipakai network_analysis.ipynb (cleaning emoji + embedding IndoBERT)
+emoji==2.16.0
+transformers==4.46.3
+torch==2.12.1
+# untuk membuka notebook
+jupyter
+ipywidgets
